@@ -4,6 +4,8 @@
 
 > **Naming note:** “Local Docs” is a descriptive product name for a documents app that runs locally. It is not affiliated with, endorsed by, or connected to Google Docs™ or any other third-party document product.
 
+[Contributing guide](CONTRIBUTING.md)
+
 ## Features
 
 - **Rich text editing** — Headings, lists, links, fonts, sizes, colors, highlights, alignment, block quotes, and more (powered by [TipTap](https://tiptap.dev/))

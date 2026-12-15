@@ -5,7 +5,7 @@
 ```bash
 git clone https://github.com/gabecodez/local-docs.git
 cd local-docs
-npm install
+npm ci
 cp .env.example .env
 ```
 
